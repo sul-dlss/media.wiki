@@ -1,4 +1,3 @@
-#### Media Cache
 There is a Media Cache Users Guide, only 45 pages:  http://www.wowza.com/resources/WowzaStreamingEngine_MediaCacheUsersGuide.pdf
 
 - "Media Cache is very flexible and extendable. It can retrieve content from HTTP-based servers that support HTTP/1.1 range requests, from network-attached file systems, and from cloud data storage services."
