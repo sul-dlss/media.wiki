@@ -1,1 +1,1 @@
-Welcome to the media wiki!
+Welcome to the SUL DLSS Media wiki!
