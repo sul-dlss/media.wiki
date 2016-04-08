@@ -1,10 +1,10 @@
 So given that the Server Side API is 2000 pages, has no table of contents (though it does have an index), I instead went to the forums.
 
-# Server Side API unofficial javadoc so you can navigate it and get an overview:
+### Server Side API unofficial javadoc so you can navigate it and get an overview:
 https://streamtoolbox.com/api/index.html
 
 
-# HTTP Provider for authentication in Wowza
+### HTTP Provider for authentication in Wowza
 
 from:  https://www.wowza.com/forums/content.php?762-How-to-use-server-side-modules-and-HTTP-Providers  contains:
 
