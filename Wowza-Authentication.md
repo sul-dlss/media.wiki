@@ -1,6 +1,12 @@
-So given that the Server Side API is 2000 pages, has no table of contents (though it does have an index), I instead went to the forums.  
+So given that the Server Side API is 2000 pages, has no table of contents (though it does have an index), I instead went to the forums.
 
-https://www.wowza.com/forums/content.php?762-How-to-use-server-side-modules-and-HTTP-Providers  contains:
+# Server Side API unofficial javadoc so you can navigate it and get an overview:
+https://streamtoolbox.com/api/index.html
+
+
+# HTTP Provider for authentication in Wowza
+
+from:  https://www.wowza.com/forums/content.php?762-How-to-use-server-side-modules-and-HTTP-Providers  contains:
 
 "HTTP Providers are mini HTTP servers that can be used to extend Wowza Streaming Engine software functionality. They are configured on a per-port basis in [install-dir]/conf/VHost.xml. An individual HTTP Provider can be protected by a user name and password. Multiple HTTP Providers can be attached to one port and a specific HTTP Provider can be selected based on a request filter. An example HTTP Provider configuration looks like this:
 
