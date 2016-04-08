@@ -12,7 +12,7 @@ There is a Media Cache Users Guide, only 45 pages:  http://www.wowza.com/resourc
     - also Amazon S3 cloud and Microsoft Azure
 
 
-Wowza forum post on using MediaCache
+##### Wowza forum post on using MediaCache
 https://www.wowza.com/forums/showthread.php?46127-media-cache-for-files-store-on-the-same-machine
 
 Relevant comments:
