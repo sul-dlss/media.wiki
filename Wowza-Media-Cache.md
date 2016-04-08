@@ -16,7 +16,7 @@ There is a Media Cache Users Guide, only 45 pages:  http://www.wowza.com/resourc
 https://www.wowza.com/forums/showthread.php?46127-media-cache-for-files-store-on-the-same-machine
 
 Relevant comments:
-“If you content is already stored on the same local disk, then Media Cache won't bring any improvements.
+“If your content is already stored on the same local disk, then Media Cache won't bring any improvements.
 
 Media Cache will help you if you have a multiple server setup, …, and the video files are stored on a network storage drive, or a remote web server. In this case, it is not efficient to store all your video files on each of the Wowza servers from your streaming platform. You can store the videos in a central location, and have the Wowza servers, using the Media Cache feature, retrieve and cache locally and deliver only the video on demand files that are being requested by the playback clients.”
 
