@@ -6,6 +6,9 @@
 
 #### sul-embed -> stacks <-> Wowza
 
+Lynn's diagram here https://consul.stanford.edu/display/GAL/Media+Stacks 
+based on image below, which is based on our discussion.
+
 ![embed/stacks wowza draft](images/IMG_1610.jpg)
 
 #### List of Questions
