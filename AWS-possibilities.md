@@ -1,14 +1,8 @@
 From a conversation with Erin Fahy on April 19, 2016;  We could consider AWS for both media storage and for transcoding.
 
-#### Storage for our media files
+### Storage for our media files
 
 Costs for AWS storage keep going down.   http://calculator.s3.amazonaws.com/index.html
-
-###### streaming files
-- file formats/densities for adaptive bitrate streaming from wowza server (if we can hook up Wowza to AWS storage for streaming)
-
-###### download files
-- file formats / densities for downloading media files.
 
 ##### price points:
 - depends on storage class:  https://aws.amazon.com/s3/storage-classes/
@@ -22,8 +16,16 @@ Costs for AWS storage keep going down.   http://calculator.s3.amazonaws.com/inde
   - Archive:  
     - "for data that is rarely accessed and a retrieval time of several hours is suitable."
     - "Amazon Glacier is a secure, durable, and extremely low-cost storage service for data archiving."
+    - think preservation masters
 
-#### Transcoding
+###### streaming files
+- file formats/densities for adaptive bitrate streaming from wowza server (if we can hook up Wowza to AWS storage for streaming)
+
+###### download files
+- file formats / densities for downloading media files.
+
+
+### Transcoding
 
 We could upload preservation master and use AWS transcoder to get derivatives; and then remove the preservation master from AWS.  Pricing is by the minute for source file and by the format(?) of the output file. As well as storage and data-transfer costs.
 
