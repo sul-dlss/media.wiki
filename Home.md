@@ -14,6 +14,10 @@ For other wiki pages, see the list of wiki pages (currently to the right)
   
   https://docs.google.com/spreadsheets/d/1u7958OeYQQ0ucdgqngi0Zadjg1Ty-mHzIAZrJY8IFK4
 
+* Media Stacks diagram (by Lynn, Apr 14, 2016)
+
+  https://consul.stanford.edu/display/GAL/Media+Stacks
+
 * JIRA backlog
   
   https://jirasul.stanford.edu/jira/secure/RapidBoard.jspa?rapidView=541&view=planning.nodetail
