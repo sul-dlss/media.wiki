@@ -13,10 +13,8 @@
 | Browser | Audio | Video | Protected
 |--------:|:-----:|:-----:|:---------:|
 |Safari   |X      |X      |X          |
-|Chrome   |       |X*     |X**        |
-|Firefox  |       |X*     |X**        |
-|Opera    |       |X*     |X**        |
-
-\* Requires HTTPS, waiting on certs
+|Chrome   |       |X     |X**        |
+|Firefox  |       |X     |X**        |
+|Opera    |       |X     |X**        |
 
 \** Requires fix in Dash.js player
