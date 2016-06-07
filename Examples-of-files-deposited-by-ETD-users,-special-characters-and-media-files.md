@@ -1,20 +1,20 @@
-**druid \ filename**
-* druid:zy861mx5047 \ HOWERY THESIS-augmented.pdf
-* druid:qt663qy7302 \ Representation and Realism in Descartes's Meditations (Final Version)-augmented.pdf
-* druid:qv127hq5619 \ Frost Where It's At-augmented.pdf
-* druid:rk563pj0625 \ Carolina's Final Thesis-augmented.pdf
-* druid:sc052gc9982 \ Appendix 3 Rozanov's Last Leaf.pdf
-* druid:tf331pd9273 \ Measuring Japan's Nursery Quality (OTA-JSD-Nov2010)-augmented.pdf
-* druid:tq216ys8435 \ Erik Miller's Ph.D. Dissertation final-augmented.pdf
-* druid:qn935ty7877 \ La Mamelle | Early Bay Area Conceptual Performance Art and The Alternative Art Archive | Ryan Tacata-augmented.pdf
-* druid:fm378rt8560 \ Alper Yetil - PHD THESIS-augmented.pdf
-* druid:gk306wd4742 \ A WORLD OF WORDS - AN EXPLORATION OF KINDERGARTENERS&#x2019; DEVELOPMENT OF ORAL VOCABULARY AND CONCEPTUAL KNOWLEDGE THROUGH TEXT-BASED DISCUSSION - Dissertation of Meredith Whitney Moran-augmented.pdf
-* druid:qh410sr1714 \ Presente-sethtrio-martinez+.wav
-* druid:qh410sr1714 \ los tiempos del alma-r-.mp3.mp3
-* druid:mk363vc6722 \ THESIS FINAL_Masalimova_Final!-augmented.pdf
-* druid:kr698ww0913 \ The Suburban Imagination [complete, 6.27.12; filed]-augmented.pdf
-* druid:np171yx2380 \ [Dissertation] micro-TEC vfinal (for submission)-augmented.pdf
-* druid:tt140by7212 \ Stein, Luke dissertation-augmented.pdf
+**druid -- filename**
+* druid:zy861mx5047 -- HOWERY THESIS-augmented.pdf
+* druid:qt663qy7302 -- Representation and Realism in Descartes's Meditations (Final Version)-augmented.pdf
+* druid:qv127hq5619 -- Frost Where It's At-augmented.pdf
+* druid:rk563pj0625 -- Carolina's Final Thesis-augmented.pdf
+* druid:sc052gc9982 -- Appendix 3 Rozanov's Last Leaf.pdf
+* druid:tf331pd9273 -- Measuring Japan's Nursery Quality (OTA-JSD-Nov2010)-augmented.pdf
+* druid:tq216ys8435 -- Erik Miller's Ph.D. Dissertation final-augmented.pdf
+* druid:qn935ty7877 -- La Mamelle | Early Bay Area Conceptual Performance Art and The Alternative Art Archive | Ryan Tacata-augmented.pdf
+* druid:fm378rt8560 -- Alper Yetil - PHD THESIS-augmented.pdf
+* druid:gk306wd4742 -- A WORLD OF WORDS - AN EXPLORATION OF KINDERGARTENERS&#x2019; DEVELOPMENT OF ORAL VOCABULARY AND CONCEPTUAL KNOWLEDGE THROUGH TEXT-BASED DISCUSSION - Dissertation of Meredith Whitney Moran-augmented.pdf
+* druid:qh410sr1714 -- Presente-sethtrio-martinez+.wav
+* druid:qh410sr1714 -- los tiempos del alma-r-.mp3.mp3
+* druid:mk363vc6722 -- THESIS FINAL_Masalimova_Final!-augmented.pdf
+* druid:kr698ww0913 -- The Suburban Imagination [complete, 6.27.12; filed]-augmented.pdf
+* druid:np171yx2380 -- [Dissertation] micro-TEC vfinal (for submission)-augmented.pdf
+* druid:tt140by7212 -- Stein, Luke dissertation-augmented.pdf
 
 **Unpublished**
 * druid:ns884fs4450 \ RE_ Getting copyright permission to put my paper into my dissertation (GSEDGE Feedback Form) - lstright@gmail.pdf
