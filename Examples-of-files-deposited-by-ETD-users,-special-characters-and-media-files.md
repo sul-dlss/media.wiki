@@ -17,14 +17,15 @@
 * druid:tt140by7212 -- Stein, Luke dissertation-augmented.pdf
 
 **Unpublished**
-* druid:ns884fs4450 \ RE_ Getting copyright permission to put my paper into my dissertation (GSEDGE Feedback Form) - lstright@gmail.pdf
-* druid:ck155rf0207 \ ARSCJ%202008.knyt.permission.pdf
-* druid:dp868gr8127 \ L. Felt, *Final* Dissertation MS-augmented.pdf
+* druid:ns884fs4450 -- RE_ Getting copyright permission to put my paper into my dissertation (GSEDGE Feedback Form) - lstright@gmail.pdf
+* druid:ck155rf0207 -- ARSCJ%202008.knyt.permission.pdf
+* druid:dp868gr8127 -- L. Felt, *Final* Dissertation MS-augmented.pdf
 
 
 ***
 Of secondary interest and fyi only, about 1.2% of ETDs to date contain media files.  We just show them as files if published and have no plans to do anything different for now, but it's good to know what the kids are up to :)
 
+```
 druid:bf668vw2021
    <file shelve="yes" size="27763371" publish="yes" mimetype="audio/x-ms-wmv" preserve="yes" id="video_final_medium3.wmv">
    <file shelve="yes" size="39411712" publish="yes" mimetype="video/mpeg" preserve="yes" id="Reconstruct.mpg">
@@ -290,3 +291,4 @@ druid:zz204gk1858
    <file publish="yes" size="925243" id="figure_3.17_circle_proposed.mp4" mimetype="application/mp4">
    <file publish="yes" size="326807" id="figure_3.17_text_thompson.mp4" mimetype="application/mp4">
    <file publish="yes" size="1250126" id="figure_3.17_circle_thompson.mp4" mimetype="application/mp4">
+```
