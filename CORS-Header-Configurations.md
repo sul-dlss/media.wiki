@@ -1,0 +1,7 @@
+## Wowza
+We use the VideoJS HLS plugin to stream video on non-safari browsers. This requires that we set the `withCredentials` flag on the ajax request to fetch the various HLS playlist manifests from the streaming server (see https://github.com/videojs/videojs-contrib-hls#list). In order for this to work, the wowza server has `Access-Control-Allow-Credentials` header set (which is set by default when CORS is enabled in wowza), which means that `Access-Control-Allow-Origin` **cannot** be set to `*` (wowza default) and instead needs to specify a host. This means that only the specified host may send credentialed requests.  This header can be configured in wowza's admin UI.
+
+There is a lot of great info on CORS at [HTML5 Rocks](http://www.html5rocks.com/en/tutorials/cors/).
+
+## Stacks
+We have an endpoint in the Stacks app (currently under the `MediaController`) that SUL Embed uses to make a credentialed AJAX request in order to determine if the user can access a file. If they do have access to stream the file, we mint a token and return it in the AJAX request.  This endpoint also sets a `Access-Control-Allow-Credentials` and therefore cannot set `Access-Control-Allow-Origin` to `*` for security purposes.  We configure which SUL Embed host is allowed to make the requests to this endpoint through settings in the `Config` gem.
